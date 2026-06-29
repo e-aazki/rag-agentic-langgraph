@@ -7,7 +7,7 @@
 
 Un système **RAG (Retrieval-Augmented Generation) agentique** construit avec **LangGraph** et des modèles locaux via **Ollama**. Ce projet illustre une approche raisonnée où l'agent planifie, évalue et réécrit ses requêtes pour améliorer la qualité des réponses.
 
-> Projet réalisé dans le cadre de l'évaluation finale du module **Mester IBDCC – Intelligence Artificielle Agentique**.
+> Projet réalisé dans le cadre de l'évaluation finale du module **Master II-BDCC – Intelligence Artificielle Agentique**.
 
 ---
 
