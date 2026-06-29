@@ -1,0 +1,162 @@
+[
+  {
+    "id": "doc1",
+    "title": "Les réseaux de neurones convolutionnels",
+    "content": "Les réseaux de neurones convolutionnels : Ceci est un article synthétique. Information 1 sur Les réseaux de neurones convolutionnels. Information 2 sur Les réseaux de neurones convolutionnels. Information 3 sur Les réseaux de neurones convolutionnels.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc2",
+    "title": "L'apprentissage par renforcement",
+    "content": "L'apprentissage par renforcement : Ceci est un article synthétique. Information 1 sur L'apprentissage par renforcement. Information 2 sur L'apprentissage par renforcement. Information 3 sur L'apprentissage par renforcement.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc3",
+    "title": "Les modèles de langage de grande taille (LLM)",
+    "content": "Les modèles de langage de grande taille (LLM) : Ceci est un article synthétique. Information 1 sur Les modèles de langage de grande taille (LLM). Information 2 sur Les modèles de langage de grande taille (LLM). Information 3 sur Les modèles de langage de grande taille (LLM).",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc4",
+    "title": "Les embeddings en NLP",
+    "content": "Les embeddings en NLP : Ceci est un article synthétique. Information 1 sur Les embeddings en NLP. Information 2 sur Les embeddings en NLP. Information 3 sur Les embeddings en NLP.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc5",
+    "title": "Le fine-tuning des modèles pré-entraînés",
+    "content": "Le fine-tuning des modèles pré-entraînés : Ceci est un article synthétique. Information 1 sur Le fine-tuning des modèles pré-entraînés. Information 2 sur Le fine-tuning des modèles pré-entraînés. Information 3 sur Le fine-tuning des modèles pré-entraînés.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc6",
+    "title": "Les systèmes de recommandation",
+    "content": "Les systèmes de recommandation : Ceci est un article synthétique. Information 1 sur Les systèmes de recommandation. Information 2 sur Les systèmes de recommandation. Information 3 sur Les systèmes de recommandation.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc7",
+    "title": "Le traitement du langage naturel",
+    "content": "Le traitement du langage naturel : Ceci est un article synthétique. Information 1 sur Le traitement du langage naturel. Information 2 sur Le traitement du langage naturel. Information 3 sur Le traitement du langage naturel.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc8",
+    "title": "Les bases de données vectorielles",
+    "content": "Les bases de données vectorielles : Ceci est un article synthétique. Information 1 sur Les bases de données vectorielles. Information 2 sur Les bases de données vectorielles. Information 3 sur Les bases de données vectorielles.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc9",
+    "title": "Les agents conversationnels",
+    "content": "Les agents conversationnels : Ceci est un article synthétique. Information 1 sur Les agents conversationnels. Information 2 sur Les agents conversationnels. Information 3 sur Les agents conversationnels.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc10",
+    "title": "L'éthique de l'IA",
+    "content": "L'éthique de l'IA : Ceci est un article synthétique. Information 1 sur L'éthique de l'IA. Information 2 sur L'éthique de l'IA. Information 3 sur L'éthique de l'IA.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc11",
+    "title": "Les architectures Transformer",
+    "content": "Les architectures Transformer : Ceci est un article synthétique. Information 1 sur Les architectures Transformer. Information 2 sur Les architectures Transformer. Information 3 sur Les architectures Transformer.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc12",
+    "title": "Le deep learning",
+    "content": "Le deep learning : Ceci est un article synthétique. Information 1 sur Le deep learning. Information 2 sur Le deep learning. Information 3 sur Le deep learning.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc13",
+    "title": "Les GPU pour l'IA",
+    "content": "Les GPU pour l'IA : Ceci est un article synthétique. Information 1 sur Les GPU pour l'IA. Information 2 sur Les GPU pour l'IA. Information 3 sur Les GPU pour l'IA.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc14",
+    "title": "Les frameworks comme PyTorch et TensorFlow",
+    "content": "Les frameworks comme PyTorch et TensorFlow : Ceci est un article synthétique. Information 1 sur Les frameworks comme PyTorch et TensorFlow. Information 2 sur Les frameworks comme PyTorch et TensorFlow. Information 3 sur Les frameworks comme PyTorch et TensorFlow.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc15",
+    "title": "Les techniques de régularisation",
+    "content": "Les techniques de régularisation : Ceci est un article synthétique. Information 1 sur Les techniques de régularisation. Information 2 sur Les techniques de régularisation. Information 3 sur Les techniques de régularisation.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc16",
+    "title": "Les méthodes d'optimisation (SGD, Adam)",
+    "content": "Les méthodes d'optimisation (SGD, Adam) : Ceci est un article synthétique. Information 1 sur Les méthodes d'optimisation (SGD, Adam). Information 2 sur Les méthodes d'optimisation (SGD, Adam). Information 3 sur Les méthodes d'optimisation (SGD, Adam).",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc17",
+    "title": "Les fonctions d'activation (ReLU, Sigmoid)",
+    "content": "Les fonctions d'activation (ReLU, Sigmoid) : Ceci est un article synthétique. Information 1 sur Les fonctions d'activation (ReLU, Sigmoid). Information 2 sur Les fonctions d'activation (ReLU, Sigmoid). Information 3 sur Les fonctions d'activation (ReLU, Sigmoid).",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc18",
+    "title": "Les couches de normalisation",
+    "content": "Les couches de normalisation : Ceci est un article synthétique. Information 1 sur Les couches de normalisation. Information 2 sur Les couches de normalisation. Information 3 sur Les couches de normalisation.",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc19",
+    "title": "Les modèles génératifs (GANs)",
+    "content": "Les modèles génératifs (GANs) : Ceci est un article synthétique. Information 1 sur Les modèles génératifs (GANs). Information 2 sur Les modèles génératifs (GANs). Information 3 sur Les modèles génératifs (GANs).",
+    "metadata": {
+      "source": "generated"
+    }
+  },
+  {
+    "id": "doc20",
+    "title": "Les modèles de séquence à séquence",
+    "content": "Les modèles de séquence à séquence : Ceci est un article synthétique. Information 1 sur Les modèles de séquence à séquence. Information 2 sur Les modèles de séquence à séquence. Information 3 sur Les modèles de séquence à séquence.",
+    "metadata": {
+      "source": "generated"
+    }
+  }
+]
