@@ -147,8 +147,8 @@ python visualize.py
 
 | Type de questions | Temps moyen (s) | Qualité perçue (1-5) | Documents conservés (moy.) |
 |-------------------|----------------|----------------------|----------------------------|
-| Simples (10)      | 3.2            | 4.5                  | 2.8                        |
-| Complexes (10)    | 5.8            | 3.8                  | 2.2                        |
+| Simples (10)      | 47.2           | 4.5                  | 2.8                        |
+| Complexes (10)    | 51.5           | 3.8                  | 2.2                        |
 
 **Observations** :
 - Les questions simples sont bien traitées avec des réponses rapides et précises.
@@ -217,8 +217,14 @@ Ce projet est réalisé dans un cadre pédagogique. Toute réutilisation est sou
 
 ## 👤 Auteur
 
-**ELGHAZI AAZKI** 
+**AAZKI Elghazi** – Étudiant en Master spécialisé **Ingénierie Informatique, Big Data et Cloud Computing (II-BDCC)**  
 [GitHub](https://github.com/e-aazki)
+
+---
+
+## 🙏 Remerciements
+
+Je tiens à exprimer ma sincère gratitude à **Mme Sara RETAL**, mon enseignante dans le cadre du module **Intelligence Artificielle Agentique** au sein du Master II-BDCC, pour son encadrement, ses conseils avisés et la qualité de ses enseignements qui m’ont permis de mener à bien ce projet. Ce travail doit beaucoup à sa pédagogie et à sa disponibilité.
 
 ---
 
